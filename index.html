@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacqui Taub | Characters in Clay</title><meta name="description" content="Handmade work by Jacqui Taub, artist behind G’sundheit Collectables.">
+<style>:root {
+  color-scheme: light;
+  --ink:#202c27; --muted:#505b50; --forest:#193b32; --paper:#f8f5ed;
+  --cream:#fffaf1; --line:#cfcfc0; --clay:#f0c5a8;
+  --serif: Georgia,'Times New Roman',serif;
+  --sans: 'Trebuchet MS',Arial,sans-serif;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--sans)}
+a {color:inherit}
+button,input,select,textarea {font:inherit}
+button {cursor:pointer}
+[hidden] {display:none!important}
+figure {margin:0}
+img,video {display:block;width:100%}
+img {height:auto}
+h1,h2,h3,p {margin:0}
+h1,h2,h3 {font-family:var(--serif);font-weight:400;line-height:1.06}
+h2 {font-size:clamp(2.2rem,4.2vw,4rem)}
+h3 {font-size:1.6rem}
+p {overflow-wrap:break-word}
+:focus-visible {outline:3px solid #a54b24;outline-offset:4px}
+.shell {width:min(100% - 5rem,82rem);margin-inline:auto}
+.skip {position:absolute;z-index:10;top:0;left:1rem;background:var(--cream);padding:.6rem 1rem;transform:translateY(-120%)}
+.skip:focus {transform:translateY(0)}
+.site-header {border-bottom:1px solid var(--line)}
+.nav,.foot {display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.6rem}
+.wordmark {font:1.8rem/1.05 var(--serif);letter-spacing:-.03em;text-decoration:none}
+nav {display:flex;flex-wrap:wrap;gap:clamp(.8rem,3vw,2.15rem)}
+nav a {font-size:.94rem;text-decoration:none}
+nav a:hover,.back:hover,.film-text a:hover {text-decoration:underline;text-underline-offset:.2em}
+.hero {display:grid;grid-template-columns:1.14fr 1fr;min-height:clamp(27rem,45vw,40rem);margin-top:2.4rem;background:var(--forest);color:var(--cream)}
+.hero-copy {display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(2rem,6vw,6rem)}
+.eyebrow {color:var(--forest);font-weight:bold;font-size:.84rem;letter-spacing:.13em;text-transform:uppercase}
+.hero .eyebrow {color:var(--clay)}
+.hero h1 {font-size:clamp(4rem,7.6vw,7.4rem);letter-spacing:-.065em;line-height:.91;margin:.63rem 0 1.5rem}
+.hero p:not(.eyebrow) {max-width:27rem;color:#eee7d9;font-size:clamp(1rem,1.4vw,1.18rem)}
+.hero-photo {position:relative;display:block;overflow:hidden;background:#d8d4c3}
+.hero-photo img {width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:59% 51%}
+.hero-photo span {position:absolute;bottom:1rem;right:1rem;padding:.35rem .7rem;color:var(--cream);background:var(--forest);font-size:.86rem}
+.hero a:focus-visible,.films a:focus-visible,.site-footer a:focus-visible {outline-color:var(--clay)}
+.calls,.detail-actions {display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem}
+.button {display:inline-flex;align-items:center;justify-content:center;min-height:2.7rem;padding:.5rem .86rem;border:1px solid var(--forest);text-decoration:none;font-size:.92rem;font-weight:bold}
+.primary {background:var(--forest);color:var(--cream)}
+.secondary {background:transparent;color:var(--forest)}
+.hero .primary {background:var(--cream);color:var(--forest);border-color:var(--cream)}
+.hero .secondary {color:var(--cream);border-color:#9db2a9}
+.button:hover {filter:brightness(.93)}
+.collection,.studio,.films,.related {padding-block:clamp(3rem,7vw,6.1rem)}
+.section-heading {display:flex;justify-content:space-between;align-items:end;gap:1.3rem;margin-bottom:1.8rem}
+.section-heading p {margin-top:.65rem;max-width:43rem;color:var(--muted)}
+.section-heading .price-note {text-align:right;font-size:.9rem;line-height:1.45;min-width:8rem}
+.catalog-controls {border-top:1px solid var(--line);padding-top:1rem;margin-bottom:1rem}
+.filters {display:flex;flex-wrap:wrap;gap:.5rem}
+.filters button {border:1px solid var(--line);background:transparent;color:var(--forest);min-height:2.6rem;padding:.4rem .75rem;font-size:.9rem}
+.filters button:hover {border-color:var(--forest)}
+.filters button[aria-pressed=true] {background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.search-row {display:flex;flex-wrap:wrap;gap:1.1rem;margin-top:1rem}
+.search-row label {display:grid;gap:.22rem;font-size:.86rem;font-weight:bold}
+.search {flex:1;max-width:28rem;min-width:min(17rem,100%)}
+.sort {min-width:10rem}
+input,select,textarea {color:var(--ink);border:1px solid var(--line);background:var(--cream);border-radius:0;padding:.47rem .6rem}
+.piece-count,#no-pieces {margin-top:.65rem;color:var(--muted);font-size:.9rem}
+.piece-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.1rem 1rem}
+.piece-card {min-width:0}
+.piece-link {display:block;text-decoration:none;height:100%}
+.art-photo,.related-photo {aspect-ratio:1.13;background:#ece8dc;overflow:hidden}
+.art-photo img,.related-photo img {height:100%;object-fit:contain}
+.piece-link:hover .art-photo img {filter:brightness(.94)}
+.card-text {padding:.62rem .12rem 0}
+.category {font-size:.79rem;color:var(--muted);margin-bottom:.22rem}
+.card-text h3 {font-size:clamp(1.24rem,1.6vw,1.62rem);line-height:1.09}
+.piece-link:hover h3 {text-decoration:underline;text-underline-offset:.15em}
+.piece-price {color:var(--forest);font-weight:bold;margin-top:.43rem;font-size:.94rem}
+.films {background:var(--forest);color:var(--cream)}
+.films .section-heading p,.film-text p {color:#e3e7df}
+.film-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2.5rem)}
+.film-grid article {min-width:0}
+video {aspect-ratio:16/9;background:#0e211c;object-fit:contain}
+.film-text {padding:1rem 0}
+.film-text p {margin:.45rem 0 .7rem}
+.film-text a {font-weight:bold;text-underline-offset:.2em}
+.studio-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.studio-card img {aspect-ratio:4/3;object-fit:cover}
+.studio-card figcaption {font:1.12rem var(--serif);padding:.55rem .05rem}
+.site-footer {background:#142c25;color:var(--cream);padding:1.5rem 0}
+.foot p {color:#d9e0d8;margin-top:.25rem;font-size:.9rem}
+.detail {padding-top:2.2rem}
+.back {display:inline-block;margin-bottom:1.25rem;text-underline-offset:.22em}
+.detail-grid {display:grid;grid-template-columns:1.23fr 1fr;gap:clamp(1.2rem,5vw,4.8rem);align-items:start}
+.detail-text {padding-block:clamp(.8rem,2.5vw,2.6rem)}
+.detail h1 {margin:.55rem 0 1rem;font-size:clamp(2.85rem,5.2vw,5.3rem);letter-spacing:-.06em}
+.detail-price {color:var(--forest);font-size:1.45rem;font-weight:bold}
+.detail-price span {font: .9rem var(--sans);display:inline-block;margin-left:.35rem;color:var(--muted)}
+.detail h2 {font-size:1.8rem;margin:1.65rem 0 .55rem}
+.story {font:1.15rem/1.68 var(--serif);max-width:31rem}
+.detail-photo {background:#ece8dc;display:grid;place-items:center;margin-bottom:1rem}
+.detail-photo img {max-height:74vh;object-fit:contain}
+.action-status {min-height:1.5rem;margin-top:.4rem;font-size:.9rem;color:var(--muted)}
+.copy-fallback {width:100%;min-height:6rem}
+.related h2 {font-size:clamp(1.7rem,3.2vw,2.8rem);margin-bottom:1rem}
+.related-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:60rem}
+.related-link {text-decoration:none;font:1.2rem var(--serif)}
+.related-link span {display:block;margin-top:.4rem}
+.related-link:hover span {text-decoration:underline}
+@media(max-width:64rem){.shell{width:min(100% - 3rem,82rem)}.piece-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-copy{padding:2.4rem}}
+@media(max-width:44rem){
+  .shell{width:calc(100% - 2rem)}.nav,.foot{min-height:4.1rem}.nav .wordmark{font-size:1.57rem}
+  .hero{grid-template-columns:1fr;margin-top:1rem}.hero-copy{padding:2.1rem 1.3rem}.hero h1{font-size:clamp(3.55rem,12vw,5.8rem)}
+  .hero-photo{min-height:0;aspect-ratio:1.22}.hero-photo img{object-position:53% 50%}
+  .section-heading{align-items:start}.piece-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.45rem .65rem}
+  .film-grid,.detail-grid{grid-template-columns:1fr}.studio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+  .related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-text{grid-row:1}.detail-photo img{max-height:69vh}
+}
+@media(max-width:25rem){nav{gap:.55rem}nav a{font-size:.84rem}.section-heading{display:block}.section-heading .price-note{text-align:left}.hero-copy{padding-inline:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav"><a class="wordmark" href="#main">Jacqui Taub</a>
+<nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#films">Films</a><a href="#studio">Studio</a></nav></div></header>
+<main id="main"><div id="gallery-view">
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-copy"><p class="eyebrow">G’sundheit Collectables</p><h1 id="hero-title">Characters<br>in Clay</h1>
+  <p>Figurines and painted objects by Jacqui Taub. Each piece has a part to play in the life of the collection.</p>
+  <div class="calls"><a class="button primary" href="#collection">Explore the collection</a><a class="button secondary" href="#promo">Watch the promo</a></div></div>
+  <a class="hero-photo" href="#piece-the-shofar-caller"><img data-src="assets/art/6031.webp" alt="A hand-glazed figure in a striped tallit sounding a shofar" loading="eager" decoding="async"><span>The Shofar Caller</span></a>
+</section>
+<section id="collection" class="shell collection" aria-labelledby="collection-title">
+  <div class="section-heading"><div><h2 id="collection-title">The collection</h2><p>Read the imagined story behind each piece and meet the characters it knows.</p></div><p class="price-note">Proposed prices in USD<br>From $1,000</p></div>
+  <div class="catalog-controls" hidden><div class="filters" aria-label="Filter by category"><button type="button" data-filter="all" aria-pressed="true">All pieces</button><button type="button" data-filter="figures" aria-pressed="false">Figurines</button><button type="button" data-filter="ritual" aria-pressed="false">Judaica</button><button type="button" data-filter="table" aria-pressed="false">Vessels &amp; table pieces</button><button type="button" data-filter="boxes" aria-pressed="false">Boxes &amp; home objects</button><button type="button" data-filter="wall" aria-pressed="false">Wall art</button></div>
+  <div class="search-row"><label class="search">Search the collection<input id="catalog-search" type="search" placeholder="Search by title or category"></label>
+  <label class="sort">Sort by<select id="catalog-sort"><option value="featured">Gallery order</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="az">Title, A to Z</option></select></label></div>
+  <p id="piece-count" class="piece-count" role="status"></p></div>
+  <p id="no-pieces" hidden>No pieces match this search.</p><div class="piece-grid" id="piece-grid"><article class="piece-card" data-category="figures" data-price="2000" data-title="The Good News" data-slug="the-good-news">
+<a class="piece-link" href="#piece-the-good-news"><figure class="art-photo"><img data-src="assets/art/6008.webp" alt="The Good News" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>The Good News</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="3000" data-title="The Rooftop Lookout" data-slug="the-rooftop-lookout">
+<a class="piece-link" href="#piece-the-rooftop-lookout"><figure class="art-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>The Rooftop Lookout</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="3000" data-title="The Blue Parcel" data-slug="the-blue-parcel">
+<a class="piece-link" href="#piece-the-blue-parcel"><figure class="art-photo"><img data-src="assets/art/6006.webp" alt="The Blue Parcel" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>The Blue Parcel</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="2000" data-title="An Extra Chair" data-slug="an-extra-chair">
+<a class="piece-link" href="#piece-an-extra-chair"><figure class="art-photo"><img data-src="assets/art/6007.webp" alt="An Extra Chair" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>An Extra Chair</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="3000" data-title="Two Loaves, One Welcome" data-slug="two-loaves-one-welcome">
+<a class="piece-link" href="#piece-two-loaves-one-welcome"><figure class="art-photo"><img data-src="assets/art/6023.webp" alt="Two Loaves, One Welcome" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>Two Loaves, One Welcome</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="3000" data-title="The Shofar Caller" data-slug="the-shofar-caller">
+<a class="piece-link" href="#piece-the-shofar-caller"><figure class="art-photo"><img data-src="assets/art/6031.webp" alt="The Shofar Caller" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>The Shofar Caller</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="4000" data-title="Neighbors on the Stone Terrace" data-slug="neighbors-on-the-stone-terrace">
+<a class="piece-link" href="#piece-neighbors-on-the-stone-terrace"><figure class="art-photo"><img data-src="assets/art/6058.webp" alt="Neighbors on the Stone Terrace" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>Neighbors on the Stone Terrace</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="figures" data-price="3000" data-title="The Blue Box Keeper" data-slug="the-blue-box-keeper">
+<a class="piece-link" href="#piece-the-blue-box-keeper"><figure class="art-photo"><img data-src="assets/art/6022.webp" alt="The Blue Box Keeper" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Figurines</p><h3>The Blue Box Keeper</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="5000" data-title="The Pomegranate Parade" data-slug="the-pomegranate-parade">
+<a class="piece-link" href="#piece-the-pomegranate-parade"><figure class="art-photo"><img data-src="assets/art/6014.webp" alt="The Pomegranate Parade" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Pomegranate Parade</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="3000" data-title="A Whisper at the Wall" data-slug="a-whisper-at-the-wall">
+<a class="piece-link" href="#piece-a-whisper-at-the-wall"><figure class="art-photo"><img data-src="assets/art/6016.webp" alt="A Whisper at the Wall" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>A Whisper at the Wall</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="6000" data-title="The Seder Table" data-slug="the-seder-table">
+<a class="piece-link" href="#piece-the-seder-table"><figure class="art-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Seder Table</h3><p class="piece-price">$6,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="5000" data-title="The Keeper of the Lights" data-slug="the-keeper-of-the-lights">
+<a class="piece-link" href="#piece-the-keeper-of-the-lights"><figure class="art-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Keeper of the Lights</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="4000" data-title="Two Lights at the Window" data-slug="two-lights-at-the-window">
+<a class="piece-link" href="#piece-two-lights-at-the-window"><figure class="art-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>Two Lights at the Window</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="1000" data-title="Pomegranate Doorway" data-slug="pomegranate-doorway">
+<a class="piece-link" href="#piece-pomegranate-doorway"><figure class="art-photo"><img data-src="assets/art/6009.webp" alt="Pomegranate Doorway" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>Pomegranate Doorway</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="1000" data-title="The Green Gate" data-slug="the-green-gate">
+<a class="piece-link" href="#piece-the-green-gate"><figure class="art-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Green Gate</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="1000" data-title="A Welcome in Silver Blue" data-slug="a-welcome-in-silver-blue">
+<a class="piece-link" href="#piece-a-welcome-in-silver-blue"><figure class="art-photo"><img data-src="assets/art/6011.webp" alt="A Welcome in Silver Blue" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>A Welcome in Silver Blue</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="2000" data-title="The Night Watch" data-slug="the-night-watch">
+<a class="piece-link" href="#piece-the-night-watch"><figure class="art-photo"><img data-src="assets/art/6012.webp" alt="The Night Watch" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Night Watch</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="1000" data-title="The Turquoise Path" data-slug="the-turquoise-path">
+<a class="piece-link" href="#piece-the-turquoise-path"><figure class="art-photo"><img data-src="assets/art/6013.webp" alt="The Turquoise Path" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Turquoise Path</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="2000" data-title="Rose at the Threshold" data-slug="rose-at-the-threshold">
+<a class="piece-link" href="#piece-rose-at-the-threshold"><figure class="art-photo"><img data-src="assets/art/6024.webp" alt="Rose at the Threshold" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>Rose at the Threshold</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="1000" data-title="One Small Flower" data-slug="one-small-flower">
+<a class="piece-link" href="#piece-one-small-flower"><figure class="art-photo"><img data-src="assets/art/6025.webp" alt="One Small Flower" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>One Small Flower</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="ritual" data-price="2000" data-title="The Double Blossom Door" data-slug="the-double-blossom-door">
+<a class="piece-link" href="#piece-the-double-blossom-door"><figure class="art-photo"><img data-src="assets/art/6026.webp" alt="The Double Blossom Door" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Judaica</p><h3>The Double Blossom Door</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="The Little Garden Cupboard" data-slug="the-little-garden-cupboard">
+<a class="piece-link" href="#piece-the-little-garden-cupboard"><figure class="art-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Little Garden Cupboard</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="The Violet Decanter" data-slug="the-violet-decanter">
+<a class="piece-link" href="#piece-the-violet-decanter"><figure class="art-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Violet Decanter</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="2000" data-title="The Reader’s Half Moon" data-slug="the-readers-half-moon">
+<a class="piece-link" href="#piece-the-readers-half-moon"><figure class="art-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Reader’s Half Moon</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="2000" data-title="Two Small Dishes" data-slug="two-small-dishes">
+<a class="piece-link" href="#piece-two-small-dishes"><figure class="art-photo"><img data-src="assets/art/6038.webp" alt="Two Small Dishes" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Two Small Dishes</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="2000" data-title="The Cobalt Blossom" data-slug="the-cobalt-blossom">
+<a class="piece-link" href="#piece-the-cobalt-blossom"><figure class="art-photo"><img data-src="assets/art/6056.webp" alt="The Cobalt Blossom" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Cobalt Blossom</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="The Garden Tumblers" data-slug="the-garden-tumblers">
+<a class="piece-link" href="#piece-the-garden-tumblers"><figure class="art-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Garden Tumblers</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="4000" data-title="Three Tall Stories" data-slug="three-tall-stories">
+<a class="piece-link" href="#piece-three-tall-stories"><figure class="art-photo"><img data-src="assets/art/6061.webp" alt="Three Tall Stories" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Three Tall Stories</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="Greenhouse Afternoon" data-slug="greenhouse-afternoon">
+<a class="piece-link" href="#piece-greenhouse-afternoon"><figure class="art-photo"><img data-src="assets/art/6062.webp" alt="Greenhouse Afternoon" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Greenhouse Afternoon</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="Across the Glass Shelf" data-slug="across-the-glass-shelf">
+<a class="piece-link" href="#piece-across-the-glass-shelf"><figure class="art-photo"><img data-src="assets/art/6063.webp" alt="Across the Glass Shelf" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Across the Glass Shelf</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="A Pair of Tall Silences" data-slug="a-pair-of-tall-silences">
+<a class="piece-link" href="#piece-a-pair-of-tall-silences"><figure class="art-photo"><img data-src="assets/art/6065.webp" alt="A Pair of Tall Silences" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>A Pair of Tall Silences</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="4000" data-title="The Plum and the Leaf" data-slug="the-plum-and-the-leaf">
+<a class="piece-link" href="#piece-the-plum-and-the-leaf"><figure class="art-photo"><img data-src="assets/art/6066.webp" alt="The Plum and the Leaf" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Plum and the Leaf</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="table" data-price="4000" data-title="Garden Duet" data-slug="garden-duet">
+<a class="piece-link" href="#piece-garden-duet"><figure class="art-photo"><img data-src="assets/art/6067.webp" alt="Garden Duet" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Garden Duet</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="table" data-price="5000" data-title="Three Seats for Flowers" data-slug="three-seats-for-flowers">
+<a class="piece-link" href="#piece-three-seats-for-flowers"><figure class="art-photo"><img data-src="assets/art/6068.webp" alt="Three Seats for Flowers" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Three Seats for Flowers</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="table" data-price="2000" data-title="The Pink Gathering" data-slug="the-pink-gathering">
+<a class="piece-link" href="#piece-the-pink-gathering"><figure class="art-photo"><img data-src="assets/art/6069.webp" alt="The Pink Gathering" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Pink Gathering</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="Green and Plum Roundels" data-slug="green-and-plum-roundels">
+<a class="piece-link" href="#piece-green-and-plum-roundels"><figure class="art-photo"><img data-src="assets/art/6070.webp" alt="Green and Plum Roundels" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Green and Plum Roundels</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="table" data-price="2000" data-title="The Last White Flower" data-slug="the-last-white-flower">
+<a class="piece-link" href="#piece-the-last-white-flower"><figure class="art-photo"><img data-src="assets/art/6071.webp" alt="The Last White Flower" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>The Last White Flower</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="table" data-price="5000" data-title="Toasts at Either End" data-slug="toasts-at-either-end">
+<a class="piece-link" href="#piece-toasts-at-either-end"><figure class="art-photo"><img data-src="assets/art/6072.webp" alt="Toasts at Either End" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>Toasts at Either End</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="table" data-price="3000" data-title="A Table for Two" data-slug="a-table-for-two">
+<a class="piece-link" href="#piece-a-table-for-two"><figure class="art-photo"><img data-src="assets/art/6073.webp" alt="A Table for Two" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Vessels &amp; table pieces</p><h3>A Table for Two</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="2000" data-title="The Purple Letter Box" data-slug="the-purple-letter-box">
+<a class="piece-link" href="#piece-the-purple-letter-box"><figure class="art-photo"><img data-src="assets/art/6027.webp" alt="The Purple Letter Box" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Purple Letter Box</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="Flowers After Rain" data-slug="flowers-after-rain">
+<a class="piece-link" href="#piece-flowers-after-rain"><figure class="art-photo"><img data-src="assets/art/6028.webp" alt="Flowers After Rain" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Flowers After Rain</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="Pink on the Windowsill" data-slug="pink-on-the-windowsill">
+<a class="piece-link" href="#piece-pink-on-the-windowsill"><figure class="art-photo"><img data-src="assets/art/6029.webp" alt="Pink on the Windowsill" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Pink on the Windowsill</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="4000" data-title="The Teal Keepsake Chest" data-slug="the-teal-keepsake-chest">
+<a class="piece-link" href="#piece-the-teal-keepsake-chest"><figure class="art-photo"><img data-src="assets/art/6032.webp" alt="The Teal Keepsake Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Teal Keepsake Chest</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="2000" data-title="The Red Bouquet Holder" data-slug="the-red-bouquet-holder">
+<a class="piece-link" href="#piece-the-red-bouquet-holder"><figure class="art-photo"><img data-src="assets/art/6033.webp" alt="The Red Bouquet Holder" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Red Bouquet Holder</h3><p class="piece-price">$2,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="The Little Green Trunk" data-slug="the-little-green-trunk">
+<a class="piece-link" href="#piece-the-little-green-trunk"><figure class="art-photo"><img data-src="assets/art/6034.webp" alt="The Little Green Trunk" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Little Green Trunk</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="4000" data-title="The Long Midnight Chest" data-slug="the-long-midnight-chest">
+<a class="piece-link" href="#piece-the-long-midnight-chest"><figure class="art-photo"><img data-src="assets/art/6035.webp" alt="The Long Midnight Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Long Midnight Chest</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="1000" data-title="A Bookmark for the Table" data-slug="a-bookmark-for-the-table">
+<a class="piece-link" href="#piece-a-bookmark-for-the-table"><figure class="art-photo"><img data-src="assets/art/6039.webp" alt="A Bookmark for the Table" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>A Bookmark for the Table</h3><p class="piece-price">$1,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="4000" data-title="Six Quiet Compartments" data-slug="six-quiet-compartments">
+<a class="piece-link" href="#piece-six-quiet-compartments"><figure class="art-photo"><img data-src="assets/art/6040.webp" alt="Six Quiet Compartments" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Six Quiet Compartments</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="The Blue Harbor Box" data-slug="the-blue-harbor-box">
+<a class="piece-link" href="#piece-the-blue-harbor-box"><figure class="art-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Blue Harbor Box</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="5000" data-title="The Red Traveling Chest" data-slug="the-red-traveling-chest">
+<a class="piece-link" href="#piece-the-red-traveling-chest"><figure class="art-photo"><img data-src="assets/art/6042.webp" alt="The Red Traveling Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Red Traveling Chest</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="4000" data-title="Four Rooms in Rose" data-slug="four-rooms-in-rose">
+<a class="piece-link" href="#piece-four-rooms-in-rose"><figure class="art-photo"><img data-src="assets/art/6043.webp" alt="Four Rooms in Rose" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Four Rooms in Rose</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="5000" data-title="The Turquoise-Lined Chest" data-slug="the-turquoise-lined-chest">
+<a class="piece-link" href="#piece-the-turquoise-lined-chest"><figure class="art-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Turquoise-Lined Chest</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="The Flowered Tall Box" data-slug="the-flowered-tall-box">
+<a class="piece-link" href="#piece-the-flowered-tall-box"><figure class="art-photo"><img data-src="assets/art/6045.webp" alt="The Flowered Tall Box" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Flowered Tall Box</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="6000" data-title="Four Vessels in a Walnut Chest" data-slug="four-vessels-in-a-walnut-chest">
+<a class="piece-link" href="#piece-four-vessels-in-a-walnut-chest"><figure class="art-photo"><img data-src="assets/art/6046.webp" alt="Four Vessels in a Walnut Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Four Vessels in a Walnut Chest</h3><p class="piece-price">$6,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="The Orchard Tissue Cover" data-slug="the-orchard-tissue-cover">
+<a class="piece-link" href="#piece-the-orchard-tissue-cover"><figure class="art-photo"><img data-src="assets/art/6048.webp" alt="The Orchard Tissue Cover" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Orchard Tissue Cover</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="4000" data-title="The Open Crimson Chest" data-slug="the-open-crimson-chest">
+<a class="piece-link" href="#piece-the-open-crimson-chest"><figure class="art-photo"><img data-src="assets/art/6049.webp" alt="The Open Crimson Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Open Crimson Chest</h3><p class="piece-price">$4,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="Landscape at the Window" data-slug="landscape-at-the-window">
+<a class="piece-link" href="#piece-landscape-at-the-window"><figure class="art-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Landscape at the Window</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="3000" data-title="A Garden on the Glass Shelf" data-slug="a-garden-on-the-glass-shelf">
+<a class="piece-link" href="#piece-a-garden-on-the-glass-shelf"><figure class="art-photo"><img data-src="assets/art/6064.webp" alt="A Garden on the Glass Shelf" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>A Garden on the Glass Shelf</h3><p class="piece-price">$3,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="5000" data-title="Four Treasures Under Glass" data-slug="four-treasures-under-glass">
+<a class="piece-link" href="#piece-four-treasures-under-glass"><figure class="art-photo"><img data-src="assets/art/6053.webp" alt="Four Treasures Under Glass" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>Four Treasures Under Glass</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="boxes" data-price="5000" data-title="The Painted Waterfront Chest" data-slug="the-painted-waterfront-chest">
+<a class="piece-link" href="#piece-the-painted-waterfront-chest"><figure class="art-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Boxes &amp; home objects</p><h3>The Painted Waterfront Chest</h3><p class="piece-price">$5,000</p></div></a></article><article class="piece-card" data-category="wall" data-price="5000" data-title="Waterfall After the Storm" data-slug="waterfall-after-the-storm">
+<a class="piece-link" href="#piece-waterfall-after-the-storm"><figure class="art-photo"><img data-src="assets/art/6060.webp" alt="Waterfall After the Storm" loading="lazy" decoding="async"></figure>
+<div class="card-text"><p class="category">Wall art</p><h3>Waterfall After the Storm</h3><p class="piece-price">$5,000</p></div></a></article></div>
+</section>
+<section id="films" class="films" aria-labelledby="film-title"><div class="shell">
+  <div class="section-heading"><div><h2 id="film-title">Films from the studio</h2><p>Jacqui recalls the figure she first imagined in Australia and an unexpected encounter in Jerusalem’s Cardo.</p></div></div>
+  <div class="film-grid">
+    <article id="promo"><video controls playsinline preload="none" data-poster="assets/film/promo-poster.webp" aria-label="Characters in Clay promotional video"><source data-src="assets/film/characters-in-clay.mp4" type="video/mp4"></video>
+    <div class="film-text"><h3>Characters in Clay</h3><p>A 58-second introduction to Jacqui and her collection.</p><a data-film-download="assets/film/characters-in-clay.mp4" href="#films">Open promo video</a></div></article>
+    <article><video controls playsinline preload="none" data-poster="assets/film/studio-poster.webp" aria-label="From Australia to the Cardo, a recent studio film"><source data-src="assets/film/from-australia-to-the-cardo.mp4" type="video/mp4"></video>
+    <div class="film-text"><h3>From Australia to the Cardo</h3><p>Jacqui tells the story in recent workshop footage, with a closer look at how she works.</p><a data-film-download="assets/film/from-australia-to-the-cardo.mp4" href="#films">Open studio film</a></div></article>
+  </div>
+</div></section>
+<section id="studio" class="shell studio" aria-labelledby="studio-title">
+  <div class="section-heading"><div><h2 id="studio-title">In the studio</h2><p>The brushes, glazes and small gestures that give the pieces their character.</p></div></div>
+  <div class="studio-grid"><figure class="studio-card"><img data-src="assets/studio/6531.webp" alt="Jacqui steadies a small piece at the workbench while she attends to its surface." loading="lazy" decoding="async"><figcaption>A Steady Hand</figcaption></figure><figure class="studio-card"><img data-src="assets/studio/6533.webp" alt="A close view of Jacqui at the bench with a fine brush in hand." loading="lazy" decoding="async"><figcaption>The Fine Brush</figcaption></figure><figure class="studio-card"><img data-src="assets/studio/6534.webp" alt="Jacqui looks up from the piece she is holding, surrounded by the tools and figures in her studio." loading="lazy" decoding="async"><figcaption>Meet Jacqui Taub</figcaption></figure><figure class="studio-card"><img data-src="assets/studio/6536.webp" alt="Jacqui works on a small figure beneath shelves of finished pieces and materials." loading="lazy" decoding="async"><figcaption>A Figure in Progress</figcaption></figure><figure class="studio-card"><img data-src="assets/studio/6583.webp" alt="An overhead view of Jacqui’s hands, tools, and clay as she works." loading="lazy" decoding="async"><figcaption>Over the Workbench</figcaption></figure><figure class="studio-card"><img data-src="assets/studio/6584.webp" alt="A wide view of the bench, shelving, and pieces around Jacqui’s chair." loading="lazy" decoding="async"><figcaption>The Studio from Above</figcaption></figure></div>
+</section></div><div id="piece-view" hidden></div></main>
+<footer class="site-footer"><div class="shell foot"><div><a class="wordmark" href="#main">Jacqui Taub</a><p>G’sundheit Collectables</p></div><nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#films">Films</a><a href="#studio">Studio</a></nav></div></footer>
+<template id="piece-a-bookmark-for-the-table"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6039.webp" alt="A Bookmark for the Table" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>A Bookmark for the Table</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">This slender green-gold piece waits beside the reader’s stand. When a story is interrupted by supper, it guards the place until everyone comes back.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Bookmark for the Table">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-long-midnight-chest"><figure class="related-photo"><img data-src="assets/art/6035.webp" alt="The Long Midnight Chest" loading="lazy" decoding="async"></figure><span>The Long Midnight Chest</span></a><a class="related-link" href="#piece-six-quiet-compartments"><figure class="related-photo"><img data-src="assets/art/6040.webp" alt="Six Quiet Compartments" loading="lazy" decoding="async"></figure><span>Six Quiet Compartments</span></a><a class="related-link" href="#piece-the-blue-harbor-box"><figure class="related-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="lazy" decoding="async"></figure><span>The Blue Harbor Box</span></a></div></section></template>
+<template id="piece-a-garden-on-the-glass-shelf"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6064.webp" alt="A Garden on the Glass Shelf" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>A Garden on the Glass Shelf</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The floral box brings the colors of the garden to the glass shelf. The two slender vessels beside it make room, and a quiet corner becomes a place to stop and look.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Garden on the Glass Shelf">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-landscape-at-the-window"><figure class="related-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="lazy" decoding="async"></figure><span>Landscape at the Window</span></a><a class="related-link" href="#piece-four-treasures-under-glass"><figure class="related-photo"><img data-src="assets/art/6053.webp" alt="Four Treasures Under Glass" loading="lazy" decoding="async"></figure><span>Four Treasures Under Glass</span></a><a class="related-link" href="#piece-the-painted-waterfront-chest"><figure class="related-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest" loading="lazy" decoding="async"></figure><span>The Painted Waterfront Chest</span></a></div></section></template>
+<template id="piece-a-pair-of-tall-silences"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6065.webp" alt="A Pair of Tall Silences" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>A Pair of Tall Silences</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The two slim stems have agreed to say nothing until the guests arrive. Then the window light catches them both at once and gives their secret away.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Pair of Tall Silences">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-green-and-plum-roundels"><figure class="related-photo"><img data-src="assets/art/6070.webp" alt="Green and Plum Roundels" loading="lazy" decoding="async"></figure><span>Green and Plum Roundels</span></a><a class="related-link" href="#piece-the-last-white-flower"><figure class="related-photo"><img data-src="assets/art/6071.webp" alt="The Last White Flower" loading="lazy" decoding="async"></figure><span>The Last White Flower</span></a><a class="related-link" href="#piece-toasts-at-either-end"><figure class="related-photo"><img data-src="assets/art/6072.webp" alt="Toasts at Either End" loading="lazy" decoding="async"></figure><span>Toasts at Either End</span></a></div></section></template>
+<template id="piece-a-table-for-two"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6073.webp" alt="A Table for Two" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>A Table for Two</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The low goblets arrive after the tall ones have made their speeches. They make a quieter toast to the two people who stayed behind to clear the table.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Table for Two">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-cobalt-blossom"><figure class="related-photo"><img data-src="assets/art/6056.webp" alt="The Cobalt Blossom" loading="lazy" decoding="async"></figure><span>The Cobalt Blossom</span></a><a class="related-link" href="#piece-the-garden-tumblers"><figure class="related-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="lazy" decoding="async"></figure><span>The Garden Tumblers</span></a><a class="related-link" href="#piece-three-tall-stories"><figure class="related-photo"><img data-src="assets/art/6061.webp" alt="Three Tall Stories" loading="lazy" decoding="async"></figure><span>Three Tall Stories</span></a></div></section></template>
+<template id="piece-a-welcome-in-silver-blue"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6011.webp" alt="A Welcome in Silver Blue" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>A Welcome in Silver Blue</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Its blue-gray face looks cool in the morning. By evening, the small bright details catch enough light to guide a late guest to the right door.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Welcome in Silver Blue">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-keeper-of-the-lights"><figure class="related-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="lazy" decoding="async"></figure><span>The Keeper of the Lights</span></a><a class="related-link" href="#piece-two-lights-at-the-window"><figure class="related-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="lazy" decoding="async"></figure><span>Two Lights at the Window</span></a><a class="related-link" href="#piece-pomegranate-doorway"><figure class="related-photo"><img data-src="assets/art/6009.webp" alt="Pomegranate Doorway" loading="lazy" decoding="async"></figure><span>Pomegranate Doorway</span></a></div></section></template>
+<template id="piece-a-whisper-at-the-wall"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6016.webp" alt="A Whisper at the Wall" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>A Whisper at the Wall</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">One white-clad figure has a wish too quiet to share at the table. At the wall she leaves it in the care of the stones, then hurries home before the loaves cool.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="A Whisper at the Wall">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-loaves-one-welcome"><figure class="related-photo"><img data-src="assets/art/6023.webp" alt="Two Loaves, One Welcome" loading="lazy" decoding="async"></figure><span>Two Loaves, One Welcome</span></a><a class="related-link" href="#piece-the-keeper-of-the-lights"><figure class="related-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="lazy" decoding="async"></figure><span>The Keeper of the Lights</span></a></div></section></template>
+<template id="piece-across-the-glass-shelf"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6063.webp" alt="Across the Glass Shelf" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Across the Glass Shelf</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The two narrow vessels stand at opposite ends of a shelf. When light runs along the glass between them, it looks as though they have found a way to keep talking.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Across the Glass Shelf">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-pink-gathering"><figure class="related-photo"><img data-src="assets/art/6069.webp" alt="The Pink Gathering" loading="lazy" decoding="async"></figure><span>The Pink Gathering</span></a><a class="related-link" href="#piece-green-and-plum-roundels"><figure class="related-photo"><img data-src="assets/art/6070.webp" alt="Green and Plum Roundels" loading="lazy" decoding="async"></figure><span>Green and Plum Roundels</span></a><a class="related-link" href="#piece-the-last-white-flower"><figure class="related-photo"><img data-src="assets/art/6071.webp" alt="The Last White Flower" loading="lazy" decoding="async"></figure><span>The Last White Flower</span></a></div></section></template>
+<template id="piece-an-extra-chair"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6007.webp" alt="An Extra Chair" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>An Extra Chair</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">With both palms up, the seated man asks how anyone could think the table was full. By the time he finishes talking, someone has already pulled up another chair.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="An Extra Chair">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-loaves-one-welcome"><figure class="related-photo"><img data-src="assets/art/6023.webp" alt="Two Loaves, One Welcome" loading="lazy" decoding="async"></figure><span>Two Loaves, One Welcome</span></a><a class="related-link" href="#piece-the-shofar-caller"><figure class="related-photo"><img data-src="assets/art/6031.webp" alt="The Shofar Caller" loading="lazy" decoding="async"></figure><span>The Shofar Caller</span></a><a class="related-link" href="#piece-neighbors-on-the-stone-terrace"><figure class="related-photo"><img data-src="assets/art/6058.webp" alt="Neighbors on the Stone Terrace" loading="lazy" decoding="async"></figure><span>Neighbors on the Stone Terrace</span></a></div></section></template>
+<template id="piece-flowers-after-rain"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6028.webp" alt="Flowers After Rain (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6030.webp" alt="Flowers After Rain (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Flowers After Rain</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A deep blue tissue-box cover keeps its patch of flowers through every season. Beside the two window lights, the painted garden still looks damp long after the rain has stopped.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Flowers After Rain">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-purple-letter-box"><figure class="related-photo"><img data-src="assets/art/6027.webp" alt="The Purple Letter Box" loading="lazy" decoding="async"></figure><span>The Purple Letter Box</span></a><a class="related-link" href="#piece-pink-on-the-windowsill"><figure class="related-photo"><img data-src="assets/art/6029.webp" alt="Pink on the Windowsill" loading="lazy" decoding="async"></figure><span>Pink on the Windowsill</span></a><a class="related-link" href="#piece-the-teal-keepsake-chest"><figure class="related-photo"><img data-src="assets/art/6032.webp" alt="The Teal Keepsake Chest" loading="lazy" decoding="async"></figure><span>The Teal Keepsake Chest</span></a></div></section></template>
+<template id="piece-four-rooms-in-rose"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6043.webp" alt="Four Rooms in Rose" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Four Rooms in Rose</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Four rose-colored compartments have a view through the lid. A family sorts its small treasures into the four rooms, then swaps two around so nobody has to be next to the hinge.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Four Rooms in Rose">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-red-traveling-chest"><figure class="related-photo"><img data-src="assets/art/6042.webp" alt="The Red Traveling Chest" loading="lazy" decoding="async"></figure><span>The Red Traveling Chest</span></a><a class="related-link" href="#piece-the-turquoise-lined-chest"><figure class="related-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="lazy" decoding="async"></figure><span>The Turquoise-Lined Chest</span></a><a class="related-link" href="#piece-the-flowered-tall-box"><figure class="related-photo"><img data-src="assets/art/6045.webp" alt="The Flowered Tall Box" loading="lazy" decoding="async"></figure><span>The Flowered Tall Box</span></a></div></section></template>
+<template id="piece-four-treasures-under-glass"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6053.webp" alt="Four Treasures Under Glass" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Four Treasures Under Glass</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Four little treasures stand in a row under a glazed lid. The keeper gives each a corner of its own but leaves the chest where everyone can admire them together.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Four Treasures Under Glass">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-a-garden-on-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6064.webp" alt="A Garden on the Glass Shelf" loading="lazy" decoding="async"></figure><span>A Garden on the Glass Shelf</span></a><a class="related-link" href="#piece-the-painted-waterfront-chest"><figure class="related-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest" loading="lazy" decoding="async"></figure><span>The Painted Waterfront Chest</span></a><a class="related-link" href="#piece-the-purple-letter-box"><figure class="related-photo"><img data-src="assets/art/6027.webp" alt="The Purple Letter Box" loading="lazy" decoding="async"></figure><span>The Purple Letter Box</span></a></div></section></template>
+<template id="piece-four-vessels-in-a-walnut-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6046.webp" alt="Four Vessels in a Walnut Chest (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6047.webp" alt="Four Vessels in a Walnut Chest (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Four Vessels in a Walnut Chest</h1>
+<p class="detail-price">$6,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Four painted vessels travel together under one lid. When it is opened for company, they catch the light in turn like guests being introduced by name.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Four Vessels in a Walnut Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-four-treasures-under-glass"><figure class="related-photo"><img data-src="assets/art/6053.webp" alt="Four Treasures Under Glass" loading="lazy" decoding="async"></figure><span>Four Treasures Under Glass</span></a><a class="related-link" href="#piece-the-turquoise-lined-chest"><figure class="related-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="lazy" decoding="async"></figure><span>The Turquoise-Lined Chest</span></a></div></section></template>
+<template id="piece-garden-duet"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6067.webp" alt="Garden Duet" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Garden Duet</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The two flared vessels turn slightly toward each other. Their flowers look ready to exchange places the moment everyone in the room looks away.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Garden Duet">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-toasts-at-either-end"><figure class="related-photo"><img data-src="assets/art/6072.webp" alt="Toasts at Either End" loading="lazy" decoding="async"></figure><span>Toasts at Either End</span></a><a class="related-link" href="#piece-a-table-for-two"><figure class="related-photo"><img data-src="assets/art/6073.webp" alt="A Table for Two" loading="lazy" decoding="async"></figure><span>A Table for Two</span></a><a class="related-link" href="#piece-the-little-garden-cupboard"><figure class="related-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard" loading="lazy" decoding="async"></figure><span>The Little Garden Cupboard</span></a></div></section></template>
+<template id="piece-green-and-plum-roundels"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6070.webp" alt="Green and Plum Roundels" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Green and Plum Roundels</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Two round vessels settle on the shelf like neighbors stopping for a rest. The green one faces the garden while the plum one keeps an eye on the kitchen.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Green and Plum Roundels">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-violet-decanter"><figure class="related-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="lazy" decoding="async"></figure><span>The Violet Decanter</span></a><a class="related-link" href="#piece-the-readers-half-moon"><figure class="related-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon" loading="lazy" decoding="async"></figure><span>The Reader’s Half Moon</span></a><a class="related-link" href="#piece-two-small-dishes"><figure class="related-photo"><img data-src="assets/art/6038.webp" alt="Two Small Dishes" loading="lazy" decoding="async"></figure><span>Two Small Dishes</span></a></div></section></template>
+<template id="piece-greenhouse-afternoon"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6062.webp" alt="Greenhouse Afternoon" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Greenhouse Afternoon</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Green and purple marks climb the tall vessel like plants looking for sun. It seems ready to tell the Violet Decanter what the garden looked like before the rain.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Greenhouse Afternoon">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-three-seats-for-flowers"><figure class="related-photo"><img data-src="assets/art/6068.webp" alt="Three Seats for Flowers" loading="lazy" decoding="async"></figure><span>Three Seats for Flowers</span></a><a class="related-link" href="#piece-the-pink-gathering"><figure class="related-photo"><img data-src="assets/art/6069.webp" alt="The Pink Gathering" loading="lazy" decoding="async"></figure><span>The Pink Gathering</span></a><a class="related-link" href="#piece-green-and-plum-roundels"><figure class="related-photo"><img data-src="assets/art/6070.webp" alt="Green and Plum Roundels" loading="lazy" decoding="async"></figure><span>Green and Plum Roundels</span></a></div></section></template>
+<template id="piece-landscape-at-the-window"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Landscape at the Window</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The tissue cover carries its own view of fields and water. When the room fills up, it offers the guests a quiet place to rest their eyes.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Landscape at the Window">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-open-crimson-chest"><figure class="related-photo"><img data-src="assets/art/6049.webp" alt="The Open Crimson Chest" loading="lazy" decoding="async"></figure><span>The Open Crimson Chest</span></a><a class="related-link" href="#piece-a-garden-on-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6064.webp" alt="A Garden on the Glass Shelf" loading="lazy" decoding="async"></figure><span>A Garden on the Glass Shelf</span></a><a class="related-link" href="#piece-four-treasures-under-glass"><figure class="related-photo"><img data-src="assets/art/6053.webp" alt="Four Treasures Under Glass" loading="lazy" decoding="async"></figure><span>Four Treasures Under Glass</span></a></div></section></template>
+<template id="piece-neighbors-on-the-stone-terrace"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6058.webp" alt="Neighbors on the Stone Terrace" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>Neighbors on the Stone Terrace</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Two neighbors meet on a rough stone terrace with opposite versions of the same story. By sundown they are telling it together and interrupting each other in exactly the same places.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Neighbors on the Stone Terrace">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-blue-box-keeper"><figure class="related-photo"><img data-src="assets/art/6022.webp" alt="The Blue Box Keeper" loading="lazy" decoding="async"></figure><span>The Blue Box Keeper</span></a><a class="related-link" href="#piece-the-good-news"><figure class="related-photo"><img data-src="assets/art/6008.webp" alt="The Good News" loading="lazy" decoding="async"></figure><span>The Good News</span></a><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a></div></section></template>
+<template id="piece-one-small-flower"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6025.webp" alt="One Small Flower" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>One Small Flower</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A single flower sits in the middle of an otherwise quiet doorway. A child traces its shape in the air every time she comes home, then tells it one thing that happened at school.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="One Small Flower">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-a-welcome-in-silver-blue"><figure class="related-photo"><img data-src="assets/art/6011.webp" alt="A Welcome in Silver Blue" loading="lazy" decoding="async"></figure><span>A Welcome in Silver Blue</span></a><a class="related-link" href="#piece-the-night-watch"><figure class="related-photo"><img data-src="assets/art/6012.webp" alt="The Night Watch" loading="lazy" decoding="async"></figure><span>The Night Watch</span></a><a class="related-link" href="#piece-the-turquoise-path"><figure class="related-photo"><img data-src="assets/art/6013.webp" alt="The Turquoise Path" loading="lazy" decoding="async"></figure><span>The Turquoise Path</span></a></div></section></template>
+<template id="piece-pink-on-the-windowsill"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6029.webp" alt="Pink on the Windowsill" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Pink on the Windowsill</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The vivid pink cover makes the quietest shelf in the house impossible to miss. Its neighbor, Flowers After Rain, is glad to have someone to talk to when the curtains are drawn.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Pink on the Windowsill">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-flowers-after-rain"><figure class="related-photo"><img data-src="assets/art/6028.webp" alt="Flowers After Rain" loading="lazy" decoding="async"></figure><span>Flowers After Rain</span></a><a class="related-link" href="#piece-the-teal-keepsake-chest"><figure class="related-photo"><img data-src="assets/art/6032.webp" alt="The Teal Keepsake Chest" loading="lazy" decoding="async"></figure><span>The Teal Keepsake Chest</span></a><a class="related-link" href="#piece-the-red-bouquet-holder"><figure class="related-photo"><img data-src="assets/art/6033.webp" alt="The Red Bouquet Holder" loading="lazy" decoding="async"></figure><span>The Red Bouquet Holder</span></a></div></section></template>
+<template id="piece-pomegranate-doorway"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6009.webp" alt="Pomegranate Doorway" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>Pomegranate Doorway</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The red doorpost piece belongs to a house where someone always calls out before coming in. At the end of the day, the Shofar Caller recognizes the doorway by its bright color alone.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Pomegranate Doorway">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-a-whisper-at-the-wall"><figure class="related-photo"><img data-src="assets/art/6016.webp" alt="A Whisper at the Wall" loading="lazy" decoding="async"></figure><span>A Whisper at the Wall</span></a><a class="related-link" href="#piece-the-seder-table"><figure class="related-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table" loading="lazy" decoding="async"></figure><span>The Seder Table</span></a><a class="related-link" href="#piece-the-keeper-of-the-lights"><figure class="related-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="lazy" decoding="async"></figure><span>The Keeper of the Lights</span></a></div></section></template>
+<template id="piece-rose-at-the-threshold"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6024.webp" alt="Rose at the Threshold" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>Rose at the Threshold</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A raised rose stands guard on the warm-toned piece by the door. The first visitor stops for a better look, giving the hostess just enough time to dust flour off her sleeves.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Rose at the Threshold">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-green-gate"><figure class="related-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="lazy" decoding="async"></figure><span>The Green Gate</span></a><a class="related-link" href="#piece-a-welcome-in-silver-blue"><figure class="related-photo"><img data-src="assets/art/6011.webp" alt="A Welcome in Silver Blue" loading="lazy" decoding="async"></figure><span>A Welcome in Silver Blue</span></a><a class="related-link" href="#piece-the-night-watch"><figure class="related-photo"><img data-src="assets/art/6012.webp" alt="The Night Watch" loading="lazy" decoding="async"></figure><span>The Night Watch</span></a></div></section></template>
+<template id="piece-six-quiet-compartments"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6040.webp" alt="Six Quiet Compartments" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>Six Quiet Compartments</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The little compartments hold their colors in a neat square. They have enough room for six finds, provided the person filling the box can decide which six to keep.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Six Quiet Compartments">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-a-bookmark-for-the-table"><figure class="related-photo"><img data-src="assets/art/6039.webp" alt="A Bookmark for the Table" loading="lazy" decoding="async"></figure><span>A Bookmark for the Table</span></a><a class="related-link" href="#piece-the-blue-harbor-box"><figure class="related-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="lazy" decoding="async"></figure><span>The Blue Harbor Box</span></a><a class="related-link" href="#piece-the-red-traveling-chest"><figure class="related-photo"><img data-src="assets/art/6042.webp" alt="The Red Traveling Chest" loading="lazy" decoding="async"></figure><span>The Red Traveling Chest</span></a></div></section></template>
+<template id="piece-the-blue-box-keeper"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6022.webp" alt="The Blue Box Keeper" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>The Blue Box Keeper</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A little blue-clad keeper sits on the lid of his box. He insists that the only proper way to open it is to tell him a story he hasn’t heard.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Blue Box Keeper">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-green-gate"><figure class="related-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="lazy" decoding="async"></figure><span>The Green Gate</span></a><a class="related-link" href="#piece-the-little-garden-cupboard"><figure class="related-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard" loading="lazy" decoding="async"></figure><span>The Little Garden Cupboard</span></a></div></section></template>
+<template id="piece-the-blue-harbor-box"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Blue Harbor Box</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A brightly painted lid sits a little open, like a window over the water. The Blue Box Keeper says he can hear the harbor from inside, but nobody has been allowed to lift the lid and check.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Blue Harbor Box">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-six-quiet-compartments"><figure class="related-photo"><img data-src="assets/art/6040.webp" alt="Six Quiet Compartments" loading="lazy" decoding="async"></figure><span>Six Quiet Compartments</span></a><a class="related-link" href="#piece-the-red-traveling-chest"><figure class="related-photo"><img data-src="assets/art/6042.webp" alt="The Red Traveling Chest" loading="lazy" decoding="async"></figure><span>The Red Traveling Chest</span></a><a class="related-link" href="#piece-four-rooms-in-rose"><figure class="related-photo"><img data-src="assets/art/6043.webp" alt="Four Rooms in Rose" loading="lazy" decoding="async"></figure><span>Four Rooms in Rose</span></a></div></section></template>
+<template id="piece-the-blue-parcel"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6006.webp" alt="The Blue Parcel" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>The Blue Parcel</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">He carries a blue bundle close to his chest and refuses to say what’s inside. The Rooftop Lookout has a theory, and the two agree to find out after supper.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Blue Parcel">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a><a class="related-link" href="#piece-an-extra-chair"><figure class="related-photo"><img data-src="assets/art/6007.webp" alt="An Extra Chair" loading="lazy" decoding="async"></figure><span>An Extra Chair</span></a></div></section></template>
+<template id="piece-the-cobalt-blossom"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6056.webp" alt="The Cobalt Blossom" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Cobalt Blossom</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The blue bowl unfolds like a flower just below the window. A rose-colored tumbler leans close enough to catch its reflection, and for a moment the petals look purple.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Cobalt Blossom">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-garden-tumblers"><figure class="related-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="lazy" decoding="async"></figure><span>The Garden Tumblers</span></a><a class="related-link" href="#piece-the-violet-decanter"><figure class="related-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="lazy" decoding="async"></figure><span>The Violet Decanter</span></a></div></section></template>
+<template id="piece-the-double-blossom-door"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6026.webp" alt="The Double Blossom Door" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Double Blossom Door</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Two raised blossoms sit close together as if they’re passing a message. By evening the message has made its way into the house and become an invitation.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Double Blossom Door">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-night-watch"><figure class="related-photo"><img data-src="assets/art/6012.webp" alt="The Night Watch" loading="lazy" decoding="async"></figure><span>The Night Watch</span></a><a class="related-link" href="#piece-the-turquoise-path"><figure class="related-photo"><img data-src="assets/art/6013.webp" alt="The Turquoise Path" loading="lazy" decoding="async"></figure><span>The Turquoise Path</span></a><a class="related-link" href="#piece-rose-at-the-threshold"><figure class="related-photo"><img data-src="assets/art/6024.webp" alt="Rose at the Threshold" loading="lazy" decoding="async"></figure><span>Rose at the Threshold</span></a></div></section></template>
+<template id="piece-the-flowered-tall-box"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6045.webp" alt="The Flowered Tall Box" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Flowered Tall Box</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A tall painted box stands upright among the lower chests. Every blossom seems to be craning for a better view of what the hosts are putting on the table.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Flowered Tall Box">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-turquoise-lined-chest"><figure class="related-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="lazy" decoding="async"></figure><span>The Turquoise-Lined Chest</span></a><a class="related-link" href="#piece-four-vessels-in-a-walnut-chest"><figure class="related-photo"><img data-src="assets/art/6046.webp" alt="Four Vessels in a Walnut Chest" loading="lazy" decoding="async"></figure><span>Four Vessels in a Walnut Chest</span></a><a class="related-link" href="#piece-the-orchard-tissue-cover"><figure class="related-photo"><img data-src="assets/art/6048.webp" alt="The Orchard Tissue Cover" loading="lazy" decoding="async"></figure><span>The Orchard Tissue Cover</span></a></div></section></template>
+<template id="piece-the-garden-tumblers"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Garden Tumblers</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">One tumbler remembers the pink flowers and the other remembers the green stems. Set together, they manage to recall the whole afternoon in the garden.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Garden Tumblers">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-plum-and-the-leaf"><figure class="related-photo"><img data-src="assets/art/6066.webp" alt="The Plum and the Leaf" loading="lazy" decoding="async"></figure><span>The Plum and the Leaf</span></a><a class="related-link" href="#piece-garden-duet"><figure class="related-photo"><img data-src="assets/art/6067.webp" alt="Garden Duet" loading="lazy" decoding="async"></figure><span>Garden Duet</span></a><a class="related-link" href="#piece-three-seats-for-flowers"><figure class="related-photo"><img data-src="assets/art/6068.webp" alt="Three Seats for Flowers" loading="lazy" decoding="async"></figure><span>Three Seats for Flowers</span></a></div></section></template>
+<template id="piece-the-good-news"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6008.webp" alt="The Good News" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>The Good News</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A blue-coated figure raises both hands to quiet the lane. He has something wonderful to tell the Shofar Caller, who is already taking a breath at the other end of the street.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Good News">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-shofar-caller"><figure class="related-photo"><img data-src="assets/art/6031.webp" alt="The Shofar Caller" loading="lazy" decoding="async"></figure><span>The Shofar Caller</span></a><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a></div></section></template>
+<template id="piece-the-green-gate"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Green Gate</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The deep green doorpost marks the quieter entrance. The keeper of the Blue Box uses it when he wants to slip home with a good story before anyone asks him to tell it.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Green Gate">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-seder-table"><figure class="related-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table" loading="lazy" decoding="async"></figure><span>The Seder Table</span></a><a class="related-link" href="#piece-the-keeper-of-the-lights"><figure class="related-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="lazy" decoding="async"></figure><span>The Keeper of the Lights</span></a><a class="related-link" href="#piece-two-lights-at-the-window"><figure class="related-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="lazy" decoding="async"></figure><span>Two Lights at the Window</span></a></div></section></template>
+<template id="piece-the-keeper-of-the-lights"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6059.webp" alt="The Keeper of the Lights" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Keeper of the Lights</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The keeper spreads his hands above a row of dark purple cups. From across the lane, the Rooftop Lookout can tell where the party is simply by watching the windows brighten.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Keeper of the Lights">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-lights-at-the-window"><figure class="related-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="lazy" decoding="async"></figure><span>Two Lights at the Window</span></a><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a></div></section></template>
+<template id="piece-the-last-white-flower"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6071.webp" alt="The Last White Flower" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Last White Flower</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The small glass vessel has room for one more white flower. It offers the flower to the keeper of the lights, who sets it where the last guest will see it.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Last White Flower">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-readers-half-moon"><figure class="related-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon" loading="lazy" decoding="async"></figure><span>The Reader’s Half Moon</span></a><a class="related-link" href="#piece-two-small-dishes"><figure class="related-photo"><img data-src="assets/art/6038.webp" alt="Two Small Dishes" loading="lazy" decoding="async"></figure><span>Two Small Dishes</span></a><a class="related-link" href="#piece-the-cobalt-blossom"><figure class="related-photo"><img data-src="assets/art/6056.webp" alt="The Cobalt Blossom" loading="lazy" decoding="async"></figure><span>The Cobalt Blossom</span></a></div></section></template>
+<template id="piece-the-little-garden-cupboard"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6018.webp" alt="The Little Garden Cupboard (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Little Garden Cupboard</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Behind its lavender front, the little cupboard keeps a garden safe from the wind. The Blue Box Keeper borrows one painted flower for a story about winter.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Little Garden Cupboard">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-garden-tumblers"><figure class="related-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="lazy" decoding="async"></figure><span>The Garden Tumblers</span></a><a class="related-link" href="#piece-three-tall-stories"><figure class="related-photo"><img data-src="assets/art/6061.webp" alt="Three Tall Stories" loading="lazy" decoding="async"></figure><span>Three Tall Stories</span></a><a class="related-link" href="#piece-greenhouse-afternoon"><figure class="related-photo"><img data-src="assets/art/6062.webp" alt="Greenhouse Afternoon" loading="lazy" decoding="async"></figure><span>Greenhouse Afternoon</span></a></div></section></template>
+<template id="piece-the-little-green-trunk"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6034.webp" alt="The Little Green Trunk" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Little Green Trunk</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The open green trunk shows off a single flower in its empty compartment. It has decided to start its collection with the one thing nobody else thought to save.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Little Green Trunk">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-red-bouquet-holder"><figure class="related-photo"><img data-src="assets/art/6033.webp" alt="The Red Bouquet Holder" loading="lazy" decoding="async"></figure><span>The Red Bouquet Holder</span></a><a class="related-link" href="#piece-the-long-midnight-chest"><figure class="related-photo"><img data-src="assets/art/6035.webp" alt="The Long Midnight Chest" loading="lazy" decoding="async"></figure><span>The Long Midnight Chest</span></a><a class="related-link" href="#piece-a-bookmark-for-the-table"><figure class="related-photo"><img data-src="assets/art/6039.webp" alt="A Bookmark for the Table" loading="lazy" decoding="async"></figure><span>A Bookmark for the Table</span></a></div></section></template>
+<template id="piece-the-long-midnight-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6035.webp" alt="The Long Midnight Chest" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Long Midnight Chest</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The dark chest lies at the end of a busy table. Someone slips a note under the lid, and it becomes the only guest in the room who can keep a secret all evening.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Long Midnight Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-little-green-trunk"><figure class="related-photo"><img data-src="assets/art/6034.webp" alt="The Little Green Trunk" loading="lazy" decoding="async"></figure><span>The Little Green Trunk</span></a><a class="related-link" href="#piece-a-bookmark-for-the-table"><figure class="related-photo"><img data-src="assets/art/6039.webp" alt="A Bookmark for the Table" loading="lazy" decoding="async"></figure><span>A Bookmark for the Table</span></a><a class="related-link" href="#piece-six-quiet-compartments"><figure class="related-photo"><img data-src="assets/art/6040.webp" alt="Six Quiet Compartments" loading="lazy" decoding="async"></figure><span>Six Quiet Compartments</span></a></div></section></template>
+<template id="piece-the-night-watch"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6012.webp" alt="The Night Watch" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Night Watch</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">This dark green doorway has a pale shape at its center. The children in the lane take turns saying what it resembles while the grown-ups finish setting the table.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Night Watch">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-lights-at-the-window"><figure class="related-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="lazy" decoding="async"></figure><span>Two Lights at the Window</span></a><a class="related-link" href="#piece-pomegranate-doorway"><figure class="related-photo"><img data-src="assets/art/6009.webp" alt="Pomegranate Doorway" loading="lazy" decoding="async"></figure><span>Pomegranate Doorway</span></a><a class="related-link" href="#piece-the-green-gate"><figure class="related-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="lazy" decoding="async"></figure><span>The Green Gate</span></a></div></section></template>
+<template id="piece-the-open-crimson-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6049.webp" alt="The Open Crimson Chest (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6050.webp" alt="The Open Crimson Chest (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Open Crimson Chest</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The red chest has been left open so a returning traveler can put one more thing inside. The small purple letter box waits next to it with a letter that nearly missed the trip.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Open Crimson Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-orchard-tissue-cover"><figure class="related-photo"><img data-src="assets/art/6048.webp" alt="The Orchard Tissue Cover" loading="lazy" decoding="async"></figure><span>The Orchard Tissue Cover</span></a><a class="related-link" href="#piece-landscape-at-the-window"><figure class="related-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="lazy" decoding="async"></figure><span>Landscape at the Window</span></a><a class="related-link" href="#piece-a-garden-on-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6064.webp" alt="A Garden on the Glass Shelf" loading="lazy" decoding="async"></figure><span>A Garden on the Glass Shelf</span></a></div></section></template>
+<template id="piece-the-orchard-tissue-cover"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6048.webp" alt="The Orchard Tissue Cover" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Orchard Tissue Cover</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Pale greens and pinks make the box look as if it was left under an orchard tree. It keeps a few flowers after the other pieces have brought theirs indoors.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Orchard Tissue Cover">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-four-vessels-in-a-walnut-chest"><figure class="related-photo"><img data-src="assets/art/6046.webp" alt="Four Vessels in a Walnut Chest" loading="lazy" decoding="async"></figure><span>Four Vessels in a Walnut Chest</span></a><a class="related-link" href="#piece-the-open-crimson-chest"><figure class="related-photo"><img data-src="assets/art/6049.webp" alt="The Open Crimson Chest" loading="lazy" decoding="async"></figure><span>The Open Crimson Chest</span></a><a class="related-link" href="#piece-landscape-at-the-window"><figure class="related-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="lazy" decoding="async"></figure><span>Landscape at the Window</span></a></div></section></template>
+<template id="piece-the-painted-waterfront-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6057.webp" alt="The Painted Waterfront Chest (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Painted Waterfront Chest</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Water and sky meet on the curved blue lid. Seen from the side, the scene looks as if it continues beyond the edge, toward wherever the Blue Harbor Box is looking.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Painted Waterfront Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-blue-harbor-box"><figure class="related-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="lazy" decoding="async"></figure><span>The Blue Harbor Box</span></a><a class="related-link" href="#piece-waterfall-after-the-storm"><figure class="related-photo"><img data-src="assets/art/6060.webp" alt="Waterfall After the Storm" loading="lazy" decoding="async"></figure><span>Waterfall After the Storm</span></a></div></section></template>
+<template id="piece-the-pink-gathering"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6069.webp" alt="The Pink Gathering" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Pink Gathering</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A pink vase catches one loose flower from the larger arrangement. It holds the flower on a shelf of its own, where it can be admired without having to compete.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Pink Gathering">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-little-garden-cupboard"><figure class="related-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard" loading="lazy" decoding="async"></figure><span>The Little Garden Cupboard</span></a><a class="related-link" href="#piece-the-violet-decanter"><figure class="related-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="lazy" decoding="async"></figure><span>The Violet Decanter</span></a><a class="related-link" href="#piece-the-readers-half-moon"><figure class="related-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon" loading="lazy" decoding="async"></figure><span>The Reader’s Half Moon</span></a></div></section></template>
+<template id="piece-the-plum-and-the-leaf"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6066.webp" alt="The Plum and the Leaf" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Plum and the Leaf</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The green vessel wears the color of leaves, and the purple one has borrowed its color from a ripe plum. They take turns guessing which will be brought to the table first.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Plum and the Leaf">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-last-white-flower"><figure class="related-photo"><img data-src="assets/art/6071.webp" alt="The Last White Flower" loading="lazy" decoding="async"></figure><span>The Last White Flower</span></a><a class="related-link" href="#piece-toasts-at-either-end"><figure class="related-photo"><img data-src="assets/art/6072.webp" alt="Toasts at Either End" loading="lazy" decoding="async"></figure><span>Toasts at Either End</span></a><a class="related-link" href="#piece-a-table-for-two"><figure class="related-photo"><img data-src="assets/art/6073.webp" alt="A Table for Two" loading="lazy" decoding="async"></figure><span>A Table for Two</span></a></div></section></template>
+<template id="piece-the-pomegranate-parade"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6014.webp" alt="The Pomegranate Parade" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Pomegranate Parade</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The red pomegranates line up beneath the watchful figure. One rolls a little out of place, and he lets it stay there so the smallest guest can see that a parade is allowed to wobble.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Pomegranate Parade">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-turquoise-path"><figure class="related-photo"><img data-src="assets/art/6013.webp" alt="The Turquoise Path" loading="lazy" decoding="async"></figure><span>The Turquoise Path</span></a><a class="related-link" href="#piece-rose-at-the-threshold"><figure class="related-photo"><img data-src="assets/art/6024.webp" alt="Rose at the Threshold" loading="lazy" decoding="async"></figure><span>Rose at the Threshold</span></a><a class="related-link" href="#piece-one-small-flower"><figure class="related-photo"><img data-src="assets/art/6025.webp" alt="One Small Flower" loading="lazy" decoding="async"></figure><span>One Small Flower</span></a></div></section></template>
+<template id="piece-the-purple-letter-box"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6027.webp" alt="The Purple Letter Box" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Purple Letter Box</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A small purple box holds a letter the Rooftop Lookout has written to the good-news messenger. He puts it away for tomorrow because today he can run over and tell him himself.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Purple Letter Box">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-painted-waterfront-chest"><figure class="related-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest" loading="lazy" decoding="async"></figure><span>The Painted Waterfront Chest</span></a><a class="related-link" href="#piece-flowers-after-rain"><figure class="related-photo"><img data-src="assets/art/6028.webp" alt="Flowers After Rain" loading="lazy" decoding="async"></figure><span>Flowers After Rain</span></a><a class="related-link" href="#piece-pink-on-the-windowsill"><figure class="related-photo"><img data-src="assets/art/6029.webp" alt="Pink on the Windowsill" loading="lazy" decoding="async"></figure><span>Pink on the Windowsill</span></a></div></section></template>
+<template id="piece-the-readers-half-moon"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6021.webp" alt="The Reader’s Half Moon (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Reader’s Half Moon</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The half-moon holder props up the page so a reader can use both hands. When the smallest guest asks for the next chapter, the reader can turn straight to it.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Reader’s Half Moon">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-greenhouse-afternoon"><figure class="related-photo"><img data-src="assets/art/6062.webp" alt="Greenhouse Afternoon" loading="lazy" decoding="async"></figure><span>Greenhouse Afternoon</span></a><a class="related-link" href="#piece-across-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6063.webp" alt="Across the Glass Shelf" loading="lazy" decoding="async"></figure><span>Across the Glass Shelf</span></a><a class="related-link" href="#piece-a-pair-of-tall-silences"><figure class="related-photo"><img data-src="assets/art/6065.webp" alt="A Pair of Tall Silences" loading="lazy" decoding="async"></figure><span>A Pair of Tall Silences</span></a></div></section></template>
+<template id="piece-the-red-bouquet-holder"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6033.webp" alt="The Red Bouquet Holder" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Red Bouquet Holder</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A bright red vessel volunteers to keep the table flowers in order. By the middle of the meal the flowers are leaning every which way, and everyone likes them better like that.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Red Bouquet Holder">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-teal-keepsake-chest"><figure class="related-photo"><img data-src="assets/art/6032.webp" alt="The Teal Keepsake Chest" loading="lazy" decoding="async"></figure><span>The Teal Keepsake Chest</span></a><a class="related-link" href="#piece-the-little-green-trunk"><figure class="related-photo"><img data-src="assets/art/6034.webp" alt="The Little Green Trunk" loading="lazy" decoding="async"></figure><span>The Little Green Trunk</span></a><a class="related-link" href="#piece-the-long-midnight-chest"><figure class="related-photo"><img data-src="assets/art/6035.webp" alt="The Long Midnight Chest" loading="lazy" decoding="async"></figure><span>The Long Midnight Chest</span></a></div></section></template>
+<template id="piece-the-red-traveling-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6042.webp" alt="The Red Traveling Chest" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Red Traveling Chest</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The red chest looks ready to set out with the shofar before dawn. In the end it stays behind to hold the small things everyone would otherwise forget to bring.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Red Traveling Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-blue-harbor-box"><figure class="related-photo"><img data-src="assets/art/6041.webp" alt="The Blue Harbor Box" loading="lazy" decoding="async"></figure><span>The Blue Harbor Box</span></a><a class="related-link" href="#piece-four-rooms-in-rose"><figure class="related-photo"><img data-src="assets/art/6043.webp" alt="Four Rooms in Rose" loading="lazy" decoding="async"></figure><span>Four Rooms in Rose</span></a><a class="related-link" href="#piece-the-turquoise-lined-chest"><figure class="related-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="lazy" decoding="async"></figure><span>The Turquoise-Lined Chest</span></a></div></section></template>
+<template id="piece-the-rooftop-lookout"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>The Rooftop Lookout</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">From the roof of the little stone house, a lookout watches for the first guest. He signals to the woman with the loaves, who has been keeping supper warm.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Rooftop Lookout">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-loaves-one-welcome"><figure class="related-photo"><img data-src="assets/art/6023.webp" alt="Two Loaves, One Welcome" loading="lazy" decoding="async"></figure><span>Two Loaves, One Welcome</span></a><a class="related-link" href="#piece-the-blue-parcel"><figure class="related-photo"><img data-src="assets/art/6006.webp" alt="The Blue Parcel" loading="lazy" decoding="async"></figure><span>The Blue Parcel</span></a></div></section></template>
+<template id="piece-the-seder-table"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table (view 1)" loading="eager" decoding="async"></figure><figure class="detail-photo"><img data-src="assets/art/6037.webp" alt="The Seder Table (view 2)" loading="lazy" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Seder Table</h1>
+<p class="detail-price">$6,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The figures gather behind a ring of colorful bowls. One guest is ready to eat, but the smallest is still rehearsing a question, so the whole table waits.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Seder Table">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-an-extra-chair"><figure class="related-photo"><img data-src="assets/art/6007.webp" alt="An Extra Chair" loading="lazy" decoding="async"></figure><span>An Extra Chair</span></a><a class="related-link" href="#piece-the-readers-half-moon"><figure class="related-photo"><img data-src="assets/art/6020.webp" alt="The Reader’s Half Moon" loading="lazy" decoding="async"></figure><span>The Reader’s Half Moon</span></a></div></section></template>
+<template id="piece-the-shofar-caller"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6031.webp" alt="The Shofar Caller" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>The Shofar Caller</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">He sounds the first note down the lane. The Good News forgets his speech, the Rooftop Lookout stops waving, and for one long breath everyone listens.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Shofar Caller">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-good-news"><figure class="related-photo"><img data-src="assets/art/6008.webp" alt="The Good News" loading="lazy" decoding="async"></figure><span>The Good News</span></a><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a></div></section></template>
+<template id="piece-the-teal-keepsake-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6032.webp" alt="The Teal Keepsake Chest" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Teal Keepsake Chest</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The floral lid closes over something worth keeping. The child who left it there remembers where to find it by counting the blossoms across the top.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Teal Keepsake Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-pink-on-the-windowsill"><figure class="related-photo"><img data-src="assets/art/6029.webp" alt="Pink on the Windowsill" loading="lazy" decoding="async"></figure><span>Pink on the Windowsill</span></a><a class="related-link" href="#piece-the-red-bouquet-holder"><figure class="related-photo"><img data-src="assets/art/6033.webp" alt="The Red Bouquet Holder" loading="lazy" decoding="async"></figure><span>The Red Bouquet Holder</span></a><a class="related-link" href="#piece-the-little-green-trunk"><figure class="related-photo"><img data-src="assets/art/6034.webp" alt="The Little Green Trunk" loading="lazy" decoding="async"></figure><span>The Little Green Trunk</span></a></div></section></template>
+<template id="piece-the-turquoise-lined-chest"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6044.webp" alt="The Turquoise-Lined Chest" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Boxes &amp; home objects</p><h1>The Turquoise-Lined Chest</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The bright lining opens like a slice of sky over the colored vessels inside. The Green Trunk, looking on from the shelf, is already thinking about what it might put in its own compartment.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Turquoise-Lined Chest">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-four-rooms-in-rose"><figure class="related-photo"><img data-src="assets/art/6043.webp" alt="Four Rooms in Rose" loading="lazy" decoding="async"></figure><span>Four Rooms in Rose</span></a><a class="related-link" href="#piece-the-flowered-tall-box"><figure class="related-photo"><img data-src="assets/art/6045.webp" alt="The Flowered Tall Box" loading="lazy" decoding="async"></figure><span>The Flowered Tall Box</span></a><a class="related-link" href="#piece-four-vessels-in-a-walnut-chest"><figure class="related-photo"><img data-src="assets/art/6046.webp" alt="Four Vessels in a Walnut Chest" loading="lazy" decoding="async"></figure><span>Four Vessels in a Walnut Chest</span></a></div></section></template>
+<template id="piece-the-turquoise-path"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6013.webp" alt="The Turquoise Path" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>The Turquoise Path</h1>
+<p class="detail-price">$1,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">A turquoise line winds down a pale doorpost. To the Rooftop Lookout it is a map, with just enough bends to lead a newcomer from the lane to the right house.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Turquoise Path">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-pomegranate-doorway"><figure class="related-photo"><img data-src="assets/art/6009.webp" alt="Pomegranate Doorway" loading="lazy" decoding="async"></figure><span>Pomegranate Doorway</span></a><a class="related-link" href="#piece-the-green-gate"><figure class="related-photo"><img data-src="assets/art/6010.webp" alt="The Green Gate" loading="lazy" decoding="async"></figure><span>The Green Gate</span></a><a class="related-link" href="#piece-a-welcome-in-silver-blue"><figure class="related-photo"><img data-src="assets/art/6011.webp" alt="A Welcome in Silver Blue" loading="lazy" decoding="async"></figure><span>A Welcome in Silver Blue</span></a></div></section></template>
+<template id="piece-the-violet-decanter"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>The Violet Decanter</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The round stopper keeps one last splash of violet inside. When the window lights go on, the whole bottle looks as if it has been saving a little of the evening for itself.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="The Violet Decanter">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-three-tall-stories"><figure class="related-photo"><img data-src="assets/art/6061.webp" alt="Three Tall Stories" loading="lazy" decoding="async"></figure><span>Three Tall Stories</span></a><a class="related-link" href="#piece-greenhouse-afternoon"><figure class="related-photo"><img data-src="assets/art/6062.webp" alt="Greenhouse Afternoon" loading="lazy" decoding="async"></figure><span>Greenhouse Afternoon</span></a><a class="related-link" href="#piece-across-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6063.webp" alt="Across the Glass Shelf" loading="lazy" decoding="async"></figure><span>Across the Glass Shelf</span></a></div></section></template>
+<template id="piece-three-seats-for-flowers"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6068.webp" alt="Three Seats for Flowers" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Three Seats for Flowers</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Three stemmed bowls make room for a spray of red blossoms. The middle one introduces the flowers to its neighbors, and the party starts without waiting for the people.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Three Seats for Flowers">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-a-table-for-two"><figure class="related-photo"><img data-src="assets/art/6073.webp" alt="A Table for Two" loading="lazy" decoding="async"></figure><span>A Table for Two</span></a><a class="related-link" href="#piece-the-little-garden-cupboard"><figure class="related-photo"><img data-src="assets/art/6017.webp" alt="The Little Garden Cupboard" loading="lazy" decoding="async"></figure><span>The Little Garden Cupboard</span></a><a class="related-link" href="#piece-the-violet-decanter"><figure class="related-photo"><img data-src="assets/art/6019.webp" alt="The Violet Decanter" loading="lazy" decoding="async"></figure><span>The Violet Decanter</span></a></div></section></template>
+<template id="piece-three-tall-stories"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6061.webp" alt="Three Tall Stories" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Three Tall Stories</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Three colored vessels stand together at the window. The tallest starts a story, the pink one supplies the detail it forgot, and the third insists it happened on a Tuesday.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Three Tall Stories">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-garden-duet"><figure class="related-photo"><img data-src="assets/art/6067.webp" alt="Garden Duet" loading="lazy" decoding="async"></figure><span>Garden Duet</span></a><a class="related-link" href="#piece-three-seats-for-flowers"><figure class="related-photo"><img data-src="assets/art/6068.webp" alt="Three Seats for Flowers" loading="lazy" decoding="async"></figure><span>Three Seats for Flowers</span></a><a class="related-link" href="#piece-the-pink-gathering"><figure class="related-photo"><img data-src="assets/art/6069.webp" alt="The Pink Gathering" loading="lazy" decoding="async"></figure><span>The Pink Gathering</span></a></div></section></template>
+<template id="piece-toasts-at-either-end"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6072.webp" alt="Toasts at Either End" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Toasts at Either End</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">Two tall goblets take their places beyond a pair of slender stems. Each thinks the other should make the first toast, so the shortest person at the table settles the matter.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Toasts at Either End">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-two-small-dishes"><figure class="related-photo"><img data-src="assets/art/6038.webp" alt="Two Small Dishes" loading="lazy" decoding="async"></figure><span>Two Small Dishes</span></a><a class="related-link" href="#piece-the-cobalt-blossom"><figure class="related-photo"><img data-src="assets/art/6056.webp" alt="The Cobalt Blossom" loading="lazy" decoding="async"></figure><span>The Cobalt Blossom</span></a><a class="related-link" href="#piece-the-garden-tumblers"><figure class="related-photo"><img data-src="assets/art/6055.webp" alt="The Garden Tumblers" loading="lazy" decoding="async"></figure><span>The Garden Tumblers</span></a></div></section></template>
+<template id="piece-two-lights-at-the-window"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6015.webp" alt="Two Lights at the Window" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Judaica</p><h1>Two Lights at the Window</h1>
+<p class="detail-price">$4,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The glass stems wait side by side for evening. When the lane goes quiet, their colors are the last things the neighbors can see from the street.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Two Lights at the Window">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-pomegranate-parade"><figure class="related-photo"><img data-src="assets/art/6014.webp" alt="The Pomegranate Parade" loading="lazy" decoding="async"></figure><span>The Pomegranate Parade</span></a><a class="related-link" href="#piece-a-whisper-at-the-wall"><figure class="related-photo"><img data-src="assets/art/6016.webp" alt="A Whisper at the Wall" loading="lazy" decoding="async"></figure><span>A Whisper at the Wall</span></a><a class="related-link" href="#piece-the-seder-table"><figure class="related-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table" loading="lazy" decoding="async"></figure><span>The Seder Table</span></a></div></section></template>
+<template id="piece-two-loaves-one-welcome"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6023.webp" alt="Two Loaves, One Welcome" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Figurines</p><h1>Two Loaves, One Welcome</h1>
+<p class="detail-price">$3,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">She holds up two golden loaves as the first guests arrive. One is for the table, and the other is for whoever knocks after everyone has sat down.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Two Loaves, One Welcome">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-rooftop-lookout"><figure class="related-photo"><img data-src="assets/art/6005.webp" alt="The Rooftop Lookout" loading="lazy" decoding="async"></figure><span>The Rooftop Lookout</span></a><a class="related-link" href="#piece-the-seder-table"><figure class="related-photo"><img data-src="assets/art/6036.webp" alt="The Seder Table" loading="lazy" decoding="async"></figure><span>The Seder Table</span></a></div></section></template>
+<template id="piece-two-small-dishes"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6038.webp" alt="Two Small Dishes" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Vessels &amp; table pieces</p><h1>Two Small Dishes</h1>
+<p class="detail-price">$2,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The two scalloped dishes disagree about which is prettier. The Violet Decanter puts them on opposite sides of the table, where each gets a fair share of the light.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Two Small Dishes">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-across-the-glass-shelf"><figure class="related-photo"><img data-src="assets/art/6063.webp" alt="Across the Glass Shelf" loading="lazy" decoding="async"></figure><span>Across the Glass Shelf</span></a><a class="related-link" href="#piece-a-pair-of-tall-silences"><figure class="related-photo"><img data-src="assets/art/6065.webp" alt="A Pair of Tall Silences" loading="lazy" decoding="async"></figure><span>A Pair of Tall Silences</span></a><a class="related-link" href="#piece-the-plum-and-the-leaf"><figure class="related-photo"><img data-src="assets/art/6066.webp" alt="The Plum and the Leaf" loading="lazy" decoding="async"></figure><span>The Plum and the Leaf</span></a></div></section></template>
+<template id="piece-waterfall-after-the-storm"><section class="shell detail"><a class="back" href="#collection">Back to the collection</a>
+<div class="detail-grid"><div class="detail-photos"><figure class="detail-photo"><img data-src="assets/art/6060.webp" alt="Waterfall After the Storm" loading="eager" decoding="async"></figure></div><div class="detail-text">
+<p class="eyebrow">Wall art</p><h1>Waterfall After the Storm</h1>
+<p class="detail-price">$5,000 <span>USD · proposed price</span></p>
+<h2>Its imagined story</h2><p class="story">The painted water keeps falling long after the rooms have gone quiet. The waterfront chest below it seems to have caught a little of the runoff in the blue on its lid.</p>
+<div class="detail-actions"><button type="button" class="button secondary copy-inquiry" hidden data-piece="Waterfall After the Storm">Copy inquiry</button></div>
+<p class="action-status" role="status"></p><textarea class="copy-fallback" readonly hidden aria-label="Text to copy"></textarea>
+</div></div></section><section class="shell related"><h2>Other pieces in the collection</h2><div class="related-grid"><a class="related-link" href="#piece-the-painted-waterfront-chest"><figure class="related-photo"><img data-src="assets/art/6054.webp" alt="The Painted Waterfront Chest" loading="lazy" decoding="async"></figure><span>The Painted Waterfront Chest</span></a><a class="related-link" href="#piece-landscape-at-the-window"><figure class="related-photo"><img data-src="assets/art/6051.webp" alt="Landscape at the Window" loading="lazy" decoding="async"></figure><span>Landscape at the Window</span></a></div></section></template>
+<script type="application/json" id="bundled-assets">{"assets/art/6031.webp":"art-6031.webp","assets/art/6008.webp":"art-6008.webp","assets/art/6005.webp":"art-6005.webp","assets/art/6006.webp":"art-6006.webp","assets/art/6007.webp":"art-6007.webp","assets/art/6023.webp":"art-6023.webp","assets/art/6058.webp":"art-6058.webp","assets/art/6022.webp":"art-6022.webp","assets/art/6014.webp":"art-6014.webp","assets/art/6016.webp":"art-6016.webp","assets/art/6036.webp":"art-6036.webp","assets/art/6059.webp":"art-6059.webp","assets/art/6015.webp":"art-6015.webp","assets/art/6009.webp":"art-6009.webp","assets/art/6010.webp":"art-6010.webp","assets/art/6011.webp":"art-6011.webp","assets/art/6012.webp":"art-6012.webp","assets/art/6013.webp":"art-6013.webp","assets/art/6024.webp":"art-6024.webp","assets/art/6025.webp":"art-6025.webp","assets/art/6026.webp":"art-6026.webp","assets/art/6017.webp":"art-6017.webp","assets/art/6019.webp":"art-6019.webp","assets/art/6020.webp":"art-6020.webp","assets/art/6038.webp":"art-6038.webp","assets/art/6056.webp":"art-6056.webp","assets/art/6055.webp":"art-6055.webp","assets/art/6061.webp":"art-6061.webp","assets/art/6062.webp":"art-6062.webp","assets/art/6063.webp":"art-6063.webp","assets/art/6065.webp":"art-6065.webp","assets/art/6066.webp":"art-6066.webp","assets/art/6067.webp":"art-6067.webp","assets/art/6068.webp":"art-6068.webp","assets/art/6069.webp":"art-6069.webp","assets/art/6070.webp":"art-6070.webp","assets/art/6071.webp":"art-6071.webp","assets/art/6072.webp":"art-6072.webp","assets/art/6073.webp":"art-6073.webp","assets/art/6027.webp":"art-6027.webp","assets/art/6028.webp":"art-6028.webp","assets/art/6029.webp":"art-6029.webp","assets/art/6032.webp":"art-6032.webp","assets/art/6033.webp":"art-6033.webp","assets/art/6034.webp":"art-6034.webp","assets/art/6035.webp":"art-6035.webp","assets/art/6039.webp":"art-6039.webp","assets/art/6040.webp":"art-6040.webp","assets/art/6041.webp":"art-6041.webp","assets/art/6042.webp":"art-6042.webp","assets/art/6043.webp":"art-6043.webp","assets/art/6044.webp":"art-6044.webp","assets/art/6045.webp":"art-6045.webp","assets/art/6046.webp":"art-6046.webp","assets/art/6048.webp":"art-6048.webp","assets/art/6049.webp":"art-6049.webp","assets/art/6051.webp":"art-6051.webp","assets/art/6064.webp":"art-6064.webp","assets/art/6053.webp":"art-6053.webp","assets/art/6054.webp":"art-6054.webp","assets/art/6060.webp":"art-6060.webp","assets/film/promo-poster.webp":"film-promo-poster.webp","assets/film/studio-poster.webp":"film-studio-poster.webp","assets/studio/6531.webp":"studio-6531.webp","assets/studio/6533.webp":"studio-6533.webp","assets/studio/6534.webp":"studio-6534.webp","assets/studio/6536.webp":"studio-6536.webp","assets/studio/6583.webp":"studio-6583.webp","assets/studio/6584.webp":"studio-6584.webp","assets/art/6030.webp":"art-6030.webp","assets/art/6047.webp":"art-6047.webp","assets/art/6018.webp":"art-6018.webp","assets/art/6050.webp":"art-6050.webp","assets/art/6057.webp":"art-6057.webp","assets/art/6021.webp":"art-6021.webp","assets/art/6037.webp":"art-6037.webp"}</script>
+<script>const grid = document.querySelector('#piece-grid');
+if (grid) {
+  const cards = Array.from(grid.querySelectorAll('.piece-card'));
+  const controls = document.querySelector('.catalog-controls');
+  const search = document.querySelector('#catalog-search');
+  const sort = document.querySelector('#catalog-sort');
+  const status = document.querySelector('#piece-count');
+  const empty = document.querySelector('#no-pieces');
+  const buttons = [...controls.querySelectorAll('[data-filter]')];
+
+  function update() {
+    const category = buttons.find(button => button.getAttribute('aria-pressed') === 'true').dataset.filter;
+    const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const sorted = cards.slice();
+    if (sort.value === 'low' || sort.value === 'high') {
+      const direction = sort.value === 'low' ? 1 : -1;
+      sorted.sort((a,b) => direction * (Number(a.dataset.price) - Number(b.dataset.price)));
+    }
+    if (sort.value === 'az') sorted.sort((a,b) => a.dataset.title.localeCompare(b.dataset.title));
+    let matches = 0;
+    for (const card of sorted) {
+      const visible = (category === 'all' || category === card.dataset.category) && terms.every(term => card.textContent.toLowerCase().includes(term));
+      card.hidden = !visible;
+      if (visible) matches++;
+      grid.append(card);
+    }
+    empty.hidden = matches > 0;
+    status.textContent = matches === 1 ? '1 piece' : `${matches} pieces`;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      update();
+    });
+  }
+  search.addEventListener('input', update);
+  sort.addEventListener('change', update);
+  controls.hidden = false;
+  update();
+}
+
+
+
+const assets=JSON.parse(document.querySelector('#bundled-assets').textContent);
+function videoUrl(path) {
+  return path.split('/').pop();
+}
+function setImages(scope) {
+  for (const img of scope.querySelectorAll('[data-src$=".webp"]')) {
+    if (!img.getAttribute('src')) img.src=assets[img.dataset.src];
+  }
+}
+function setFilms() {
+  for (const video of document.querySelectorAll('video[data-poster]')) {
+    video.setAttribute("poster",assets[video.dataset.poster]);
+    video.setAttribute("src",videoUrl(video.querySelector("source").dataset.src));
+  }
+  for (const link of document.querySelectorAll('[data-film-download]')) {
+    const key=link.dataset.filmDownload;
+    link.href=videoUrl(key);
+    link.download=key.split('/').pop();
+  }
+}
+const galleryView=document.querySelector('#gallery-view');
+const pieceView=document.querySelector('#piece-view');
+function show() {
+  const id=location.hash.slice(1);
+  const template=id.startsWith('piece-') && document.getElementById(id);
+  if (template instanceof HTMLTemplateElement) {
+    for (const video of galleryView.querySelectorAll('video')) video.pause();
+    if (pieceView.dataset.piece !== id) {
+      pieceView.replaceChildren(template.content.cloneNode(true));
+      pieceView.dataset.piece=id;
+      setImages(pieceView);
+    }
+    galleryView.hidden=true;
+    pieceView.hidden=false;
+    pieceView.querySelector('.copy-inquiry').hidden=false;
+    document.title=pieceView.querySelector('h1').textContent+' | Jacqui Taub';
+    window.scrollTo({top:0,behavior:'instant'});
+    return;
+  }
+  pieceView.hidden=true;
+  galleryView.hidden=false;
+  document.title='Jacqui Taub | Characters in Clay';
+  if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+}
+pieceView.addEventListener('click',async e=>{
+  const button=e.target.closest('.copy-inquiry');
+  if (!button) return;
+  const msg='Hello Jacqui, I’m interested in “'+button.dataset.piece+'.” Could you confirm its availability, dimensions, and price? '+location.href;
+  const fallback=pieceView.querySelector('.copy-fallback');
+  const status=pieceView.querySelector('.action-status');
+  try {
+    await navigator.clipboard.writeText(msg);
+    fallback.hidden=true;
+    status.textContent='Inquiry copied.';
+  } catch {
+    fallback.value=msg;
+    fallback.hidden=false;
+    fallback.focus();
+    fallback.select();
+    status.textContent='Select and copy the inquiry below.';
+  }
+});
+setImages(galleryView);
+setFilms();
+window.addEventListener('hashchange',show);
+show();
+</script>
+</body></html>
