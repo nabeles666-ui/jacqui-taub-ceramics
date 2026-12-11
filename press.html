@@ -52,6 +52,13 @@ article p:not(.eyebrow){margin-top:1rem;font-size:1.08rem}
 .press-links a{text-underline-offset:.2em}
 @media(max-width:48rem){.shell{width:calc(100% - 2rem)}.press-layout{grid-template-columns:1fr}.nav{padding-block:.6rem}nav a{font-size:.88rem}}
 @media(max-width:29rem){.nav{align-items:flex-start;flex-direction:column;gap:.5rem}.wordmark{font-size:1.6rem}}
+.comic-reader{grid-column:1/-1;width:min(100%,58rem);margin-inline:auto;border-top:1px solid var(--line);padding-top:clamp(1.5rem,4vw,3rem);scroll-margin-top:1rem}
+.comic-reader header{margin-bottom:1.3rem}
+.comic-reader header h2{margin:.25rem 0 .55rem}
+.comic-reader header a{text-underline-offset:.2em}
+.comic-reader figure+figure{margin-top:clamp(1.15rem,4vw,2.5rem)}
+.comic-reader img{height:auto;background:#e9decc}
+.comic-reader figcaption{padding:.4rem 0;font-size:.9rem;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -73,9 +80,15 @@ article p:not(.eyebrow){margin-top:1rem;font-size:1.08rem}
 <p class="eyebrow">Illustrated story</p>
 <h2 id="comic-title">The Clay Remembered</h2>
 <p>Jacqui’s figurines come to life, tell her their stories, and help her get to the studio. At her bench, she shapes their world in clay.</p>
-<a href="Jacqui-Taub-The-Clay-Remembered.pdf">Read the comic (PDF)</a>
-<p class="metadata">4 pages · 22 MB</p>
+<a href="#comic-pages">Read the comic</a>
 </aside>
+<section id="comic-pages" class="comic-reader" aria-labelledby="comic-pages-title" tabindex="-1">
+<header><h2 id="comic-pages-title">The Clay Remembered</h2><p>Four pages · <a href="Jacqui-Taub-The-Clay-Remembered.pdf" download>Download the PDF</a></p></header>
+<figure id="comic-page-1"><img src="clay-remembered-page-1.webp" width="1024" height="1536" alt="Jacqui puts on her braces, prays, and turns on country music. A flash of light appears as she sculpts a figurine." fetchpriority="high" decoding="async"><figcaption>Page 1 · When I Am Working</figcaption></figure>
+<figure id="comic-page-2"><img src="clay-remembered-page-2.webp" width="1024" height="1536" alt="Jacqui enters a world of clay figures and gives a figure in a striped tallit a mouth so he can speak." loading="lazy" decoding="async"><figcaption>Page 2 · The Clay Remembered</figcaption></figure>
+<figure id="comic-page-3"><img src="clay-remembered-page-3.webp" width="1024" height="1536" alt="The figures tell Jacqui about a flood. She rebuilds their bridge in clay, and the characters reunite as their spirits rise." loading="lazy" decoding="async"><figcaption>Page 3 · The World They Remembered</figcaption></figure>
+<figure id="comic-page-4"><img src="clay-remembered-page-4.webp" width="1024" height="1536" alt="The figurines bring Jacqui her shoes and wrist braces and help her get to the studio. They bring her clay and a prayer book, then she sculpts their story." loading="lazy" decoding="async"><figcaption>Page 4 · The Morning Crew</figcaption></figure>
+</section>
 </main>
 </body>
 </html>
