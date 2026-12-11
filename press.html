@@ -59,6 +59,11 @@ article p:not(.eyebrow){margin-top:1rem;font-size:1.08rem}
 .comic-reader figure+figure{margin-top:clamp(1.15rem,4vw,2.5rem)}
 .comic-reader img{height:auto;background:#e9decc}
 .comic-reader figcaption{padding:.4rem 0;font-size:.9rem;color:var(--muted)}
+html{scroll-behavior:auto}
+.press-layout:has(.comic-reader:target){display:block;padding-top:1.4rem}
+.press-layout:has(.comic-reader:target)>article,.press-layout:has(.comic-reader:target)>.comic{display:none}
+.comic-reader:target{border-top:0;padding-top:0}
+.comic-reader header .back-to-release{display:inline-block;margin-bottom:.65rem}
 </style>
 </head>
 <body>
@@ -83,7 +88,7 @@ article p:not(.eyebrow){margin-top:1rem;font-size:1.08rem}
 <a href="#comic-pages">Read the comic</a>
 </aside>
 <section id="comic-pages" class="comic-reader" aria-labelledby="comic-pages-title" tabindex="-1">
-<header><h2 id="comic-pages-title">The Clay Remembered</h2><p>Four pages · <a href="Jacqui-Taub-The-Clay-Remembered.pdf" download>Download the PDF</a></p></header>
+<header><a class="back-to-release" href="press.html">Back to the press release</a><h2 id="comic-pages-title">The Clay Remembered</h2><p>Four pages · <a href="Jacqui-Taub-The-Clay-Remembered.pdf" download>Download the PDF</a></p></header>
 <figure id="comic-page-1"><img src="clay-remembered-page-1.webp" width="1024" height="1536" alt="Jacqui puts on her braces, prays, and turns on country music. A flash of light appears as she sculpts a figurine." fetchpriority="high" decoding="async"><figcaption>Page 1 · When I Am Working</figcaption></figure>
 <figure id="comic-page-2"><img src="clay-remembered-page-2.webp" width="1024" height="1536" alt="Jacqui enters a world of clay figures and gives a figure in a striped tallit a mouth so he can speak." loading="lazy" decoding="async"><figcaption>Page 2 · The Clay Remembered</figcaption></figure>
 <figure id="comic-page-3"><img src="clay-remembered-page-3.webp" width="1024" height="1536" alt="The figures tell Jacqui about a flood. She rebuilds their bridge in clay, and the characters reunite as their spirits rise." loading="lazy" decoding="async"><figcaption>Page 3 · The World They Remembered</figcaption></figure>
